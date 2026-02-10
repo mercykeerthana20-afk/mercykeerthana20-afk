@@ -1,12 +1,12 @@
-# Hi 👋, I'm Your Name
+# Hi 👋, I'm Mercy keerthana M
 
-🎓 Final Year CSE Student  
+🎓 java developer intern  
 💻 Java | Web Development | SQL | DSA  
 🚀 Preparing for Placements & Internships  
 
 ## 🔗 Links
 - 🌐 Portfolio: https://yourportfoliolink
-- 💼 LinkedIn: https://linkedin.com/in/yourname
+- 💼 LinkedIn: https://www.linkedin.com/in/mercy-keerthana/
 
 ## 🛠 Skills
 - Java
@@ -15,8 +15,8 @@
 - Data Structures & Algorithms
 
 ## 📂 Projects
-- Student Management System (Java + SQL)
-- To Do List Web App
-- Login & Registration System
+- Multimodal AI for inclusive human Avatar
+- sigma-gpt
+- Wanderlust
 
 Thanks for visiting my profile 😊
