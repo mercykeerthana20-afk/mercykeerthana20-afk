@@ -1,16 +1,22 @@
-## Hi there 👋
+# Hi 👋, I'm Your Name
 
-<!--
-**mercykeerthana20-afk/mercykeerthana20-afk** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Final Year CSE Student  
+💻 Java | Web Development | SQL | DSA  
+🚀 Preparing for Placements & Internships  
 
-Here are some ideas to get you started:
+## 🔗 Links
+- 🌐 Portfolio: https://yourportfoliolink
+- 💼 LinkedIn: https://linkedin.com/in/yourname
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠 Skills
+- Java
+- HTML, CSS, JavaScript
+- SQL
+- Data Structures & Algorithms
+
+## 📂 Projects
+- Student Management System (Java + SQL)
+- To Do List Web App
+- Login & Registration System
+
+Thanks for visiting my profile 😊
